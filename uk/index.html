@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <!-- Fichier fabriqué par _build/version-uk.py à partir de ../index.html et de _build/textes-uk.txt.
      Ne pas le modifier à la main : corriger la page française ou le fichier de traductions, puis relancer le script. -->
-<html lang="en-GB">
+<html lang="en-GB" data-palette="foret" data-images="solution">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Justdoo · Odoo, AI and a managed back office for SMEs</title>
-<meta name="description" content="Justdoo sets up Odoo in your business, puts AI to work for your teams and runs your admin from its service centre in Portugal. Behind Justdoo stands Empakt.">
+<meta name="description" content="Justdoo sets up Odoo in your business, puts AI to work for your teams and runs your admin from its service centre in Portugal. Behind Justdoo stands empakt.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Justdoo · Do what you do best, we justdoo the rest">
-<meta property="og:description" content="Odoo, AI and a managed back office for SMEs. Behind Justdoo stands Empakt.">
+<meta property="og:description" content="Odoo, AI and a managed back office for SMEs. Behind Justdoo stands empakt.">
 <meta name="theme-color" content="#FFF8ED">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFF8ED'/%3E%3Crect x='3' y='9' width='26' height='14' rx='7' fill='%234A148C'/%3E%3Ccircle cx='10' cy='16' r='3.6' fill='none' stroke='%23FFF8ED' stroke-width='2'/%3E%3Ccircle cx='22' cy='16' r='4.6' fill='%23FF7043'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@
   --sur-bouton: var(--papier);
   --repere: var(--orchidee);                                   /* surtitres et numéros */
   --point-carte: color-mix(in srgb, var(--orchidee) 36%, var(--papier));
-  --maison: var(--amethyste);                                  /* fond de la section Empakt */
+  --maison: var(--amethyste);                                  /* fond de la section empakt */
   --bloc: var(--peche);                                        /* fond de la section mise en avant */
   --actif: color-mix(in srgb, var(--peche) 55%, var(--papier)); /* fond d'une option activée */
 
@@ -86,7 +86,7 @@
 
 /* Palettes de la maquette (exercice du 26/11/2026). Le choix se fait dans le panneau
    « Logo, images, couleurs » (section 8). Une palette redéfinit quatre teintes, tout le reste en découle.
-   Les noms des variables datent de la palette d'origine : --amethyste = teinte foncée (textes, boutons, bloc Empakt),
+   Les noms des variables datent de la palette d'origine : --amethyste = teinte foncée (textes, boutons, bloc empakt),
    --orchidee = teinte vive (surtitres, carte), --corail = accent (interrupteur, disque), --peche = teinte claire.
    Chaque palette a été contrôlée : tous les textes restent au-dessus de 4,5 de contraste. */
 [data-palette="origine"] { --amethyste: #4A148C; --orchidee: #A842C4; --corail: #FF7043; --peche: #FFCC80; }
@@ -186,8 +186,8 @@ html:not(.js) .avec-js { display: none; }
 
 /* Libellés qui changent avec l'état d'un interrupteur. */
 .si-oui { display: none; }
-.role__choix.est-fait .si-non, [aria-checked="true"] .si-non, .journal__ligne.est-fait .si-non { display: none; }
-.role__choix.est-fait .si-oui, [aria-checked="true"] .si-oui, .journal__ligne.est-fait .si-oui { display: inline; }
+.role__choix.est-fait .si-non, [aria-checked="true"] .si-non { display: none; }
+.role__choix.est-fait .si-oui, [aria-checked="true"] .si-oui { display: inline; }
 
 /* Logotype : « justd » puis l'interrupteur en position « on ». */
 .logo { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
@@ -305,10 +305,7 @@ html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + 
 .journal__ligne { display: grid; grid-template-columns: 3.1rem minmax(0, 1fr) auto; align-items: center; column-gap: .75rem; padding: .72rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
 .journal__ligne time { font-size: .875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .journal__quoi { font-size: 1rem; font-weight: 600; line-height: 1.25; }
-.journal__note { display: block; margin-top: .1rem; font-size: .8125rem; font-weight: 500; }
 .journal .bascule { --h: 1.125rem; }
-.journal__valider { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; margin: -.65rem -.33rem; padding: 0; border: 0; border-radius: 999px; background: none; color: inherit; cursor: pointer; }
-.journal__valider:focus-visible { outline-color: var(--sur-accent); outline-offset: -4px; border-radius: 999px; }
 
 @media (min-width: 1200px) {
   .heros { --st: calc(1.125rem + var(--st-mb)); }
@@ -339,9 +336,10 @@ html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + 
 .role h3 { margin-bottom: .5rem; }
 .role p { color: var(--encre-douce); max-width: 24em; }
 .role p { margin-bottom: 1.25rem; }
-/* Décoratif (demande de JS du 21/11) : pas de clic, le script allume chaque interrupteur quand il entre à l'écran. */
+/* Décoratif (demande de JS du 21/11) : pas de clic, le script allume chaque interrupteur quand il entre à l'écran.
+   Réduit et insensible à la souris depuis le 07/12 : en grand, des visiteurs le prenaient pour un bouton (Review P7). */
 .role__choix { position: relative; display: inline-flex; align-items: center; gap: .875rem; min-height: 2.75rem; margin-top: auto; font-weight: 600; }
-.role__choix .bascule { --h: 1.75rem; }
+.role__choix .bascule { --h: 1.125rem; pointer-events: none; }
 .constat__chute { margin-top: clamp(48px, 6vw, 96px); row-gap: 2.5rem; align-items: center; }
 .constat__mots { grid-column: 1 / span 8; }
 .constat__phrase { font-family: var(--f-titre); font-size: clamp(1.5rem, 3vw, 2.625rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.14; color: var(--titre); }
@@ -368,7 +366,6 @@ html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + 
 .option strong { display: block; font-weight: 600; line-height: 1.3; }
 .option__desc { display: block; margin-top: .15rem; font-size: .9375rem; line-height: 1.4; color: var(--encre-douce); }
 .option .bascule { --h: 1.5rem; }
-.service__avec { margin-top: auto; padding-top: 1.25rem; font-size: .9375rem; font-weight: 500; }
 .choix { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-top: clamp(32px, 4vw, 56px); padding-top: 1.5rem; border-top: 1.5px solid var(--encre); }
 .choix__titre { font-family: var(--f-titre); font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; color: var(--titre); }
 .choix__liste { margin-top: .3rem; max-width: 46em; }
@@ -405,14 +402,13 @@ html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + 
 .mode + .mode { padding-left: var(--gouttiere); border-left: 1px solid var(--filet-fort); }
 .mode__etiquette { margin-bottom: 1.5rem; font-size: .9375rem; font-weight: 600; color: var(--repere); }
 .mode h3 { font-size: clamp(1.625rem, 2.6vw, 2.375rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.04; margin-bottom: 1rem; }
-.mode > p:not(.mode__prix) { max-width: 30em; }
+.mode > p { max-width: 30em; }
 .mode .puces { margin-top: 1.5rem; font-weight: 500; }
-.mode__prix { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--filet-fort); font-family: var(--f-titre); font-size: 1.125rem; font-weight: 700; letter-spacing: -0.02em; color: var(--titre); }
-.mode__prix span { order: -1; font-family: var(--f-texte); font-size: .875rem; font-weight: 500; letter-spacing: 0; color: var(--encre); }
-.mode .puces + .mode__prix { margin-top: 2rem; }
+.mode__inclus { margin-top: 1.5rem; font-weight: 600; }
+.mode__inclus + .puces { margin-top: .75rem; }
 .modes__note { margin-top: 2rem; color: var(--encre-douce); }
 
-/* Empakt : la maison derrière Justdoo, sur fond améthyste. */
+/* empakt : la maison derrière Justdoo, sur fond améthyste. */
 .empakt { background: var(--maison); color: var(--papier); --filet-fort: color-mix(in srgb, var(--papier) 30%, transparent); }
 .empakt h2, .empakt h3 { color: var(--papier); }
 .empakt :focus-visible { outline-color: var(--papier); }
@@ -470,7 +466,10 @@ html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + 
 .pied nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .pied__porte { grid-column: 10 / -1; font-size: .875rem; font-weight: 500; }
 .pied__porte img { width: 148px; margin-top: .75rem; }
-.pied__bas { margin-top: clamp(32px, 4vw, 56px); padding-top: 1.25rem; border-top: 1px solid var(--filet-fort); font-size: .8125rem; color: var(--encre-douce); }
+.pied__bas { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; margin-top: clamp(32px, 4vw, 56px); padding-top: 1.25rem; border-top: 1px solid var(--filet-fort); font-size: .8125rem; color: var(--encre-douce); }
+.pied__legal { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.pied__legal a { text-underline-offset: .25em; }
+.formulaire__mention a { text-underline-offset: .2em; }
 
 /* ==========================================================================
    7. ADAPTATION AUX ÉCRANS
@@ -479,11 +478,15 @@ html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + 
   /* Trois cartes côte à côte : une sous-grille aligne chaque ligne (titre, texte, options, pied) d'une carte à l'autre. */
   @supports (grid-template-rows: subgrid) {
     .services { row-gap: 0; }
-    .service { display: grid; grid-row: span 10; grid-template-rows: subgrid; }
-    .service__corps { display: grid; grid-row: span 9; grid-template-rows: subgrid; }
+    .service { display: grid; grid-row: span 9; grid-template-rows: subgrid; }
+    .service__corps { display: grid; grid-row: span 8; grid-template-rows: subgrid; }
     .options { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
     .options li { display: grid; }
-    .service__avec { margin-top: 0; align-self: end; }
+    /* Safari calculait trop courte la ligne de l'image (aspect-ratio dans une sous-grille) : l'image recouvrait le numéro
+       et le titre de la carte (Review P7, retour n° 22). Un padding en pourcentage se résout sur la largeur de la carte,
+       connue avant le calcul des lignes, dans tous les navigateurs. */
+    .service > .visuel { aspect-ratio: auto; height: 0; padding-bottom: calc(100% * 2 / 3); }
+    .service > .visuel > * { position: absolute; inset: 0; }
   }
 }
 @media (max-width: 1023px) {
@@ -719,7 +722,7 @@ html.logos-ouverts { overflow: hidden; }
       <a href="#offre">What we do</a>
       <a href="#back-office">Service centre</a>
       <a href="#modes">Two modes</a>
-      <a href="#empakt">Empakt</a>
+      <a href="#empakt">empakt</a>
     </nav>
     <div class="entete__fin">
       <a class="langue" id="langue-entete" href="../index.html" hreflang="fr"><span class="langue__code langue__code--uk" aria-hidden="true">UK</span><span class="bascule" aria-hidden="true"><span class="bascule__point"></span></span><span class="langue__code langue__code--fr" aria-hidden="true">FR</span><span class="sr" lang="fr">Version française</span></a>
@@ -739,7 +742,7 @@ html.logos-ouverts { overflow: hidden; }
       </div>
 
       <div class="heros__texte">
-        <p class="chapo">We set up Odoo in your business, put AI to work for your teams and run your admin from our service centre in Portugal.</p>
+        <p class="chapo">We free your time from the boring tasks, leveraging best-in-class technology and human potential.</p>
         <div class="heros__actions">
           <a class="btn" href="#contact">Discuss your project</a>
           <a class="lien" href="#offre">See our à la carte services <span aria-hidden="true">&rarr;</span></a>
@@ -748,23 +751,25 @@ html.logos-ouverts { overflow: hidden; }
 
       <div class="heros__pied">
         <p class="formule">Odoo <i>+</i> AI <i>+</i> Managed back office</p>
-        <a class="porte" href="#empakt"><span>Behind Justdoo stands</span><img src="../assets/empakt-logo-vert.svg" alt="Empakt" width="336" height="96"></a>
+        <a class="porte" href="#empakt"><span>Behind Justdoo stands</span><img src="../assets/empakt-logo-vert.svg" alt="empakt" width="336" height="96"></a>
       </div>
 
       <div class="heros__journal">
         <div class="disque">
           <div class="journal" id="journal">
             <div class="journal__tete">
-              <h2 class="journal__titre">The rest, today</h2>
-              <p class="journal__genre">A typical day</p>
+              <h2 class="journal__titre">To do</h2>
+              <p class="journal__genre">Handled by justdoo</p>
             </div>
+            <!-- Allumé : ce que Justdoo a pris en charge. Éteint : ce qui reste au dirigeant (retour Review P7 n° 24). -->
             <ol role="list">
-              <li class="journal__ligne est-fait"><time datetime="08:40">08:40</time><span class="journal__quoi">Sales invoices raised</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
-              <li class="journal__ligne est-fait"><time datetime="09:15">09:15</time><span class="journal__quoi">Payment reminders sent</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
-              <li class="journal__ligne est-fait"><time datetime="10:30">10:30</time><span class="journal__quoi">Customer payments matched</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
-              <li class="journal__ligne est-fait"><time datetime="11:50">11:50</time><span class="journal__quoi">Purchase orders placed</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
-              <li class="journal__ligne" id="ligne-paiements"><time datetime="14:00">14:00</time><span class="journal__quoi">Payments prepared<span class="journal__note"><span class="si-non">Awaiting your approval</span><span class="si-oui">Approved by you</span></span></span><span class="bascule sans-js" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><button type="button" class="journal__valider avec-js" role="switch" aria-checked="false" aria-label="Approve the prepared payments (example)"><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span></button></li>
-              <li class="journal__ligne"><time datetime="16:30">16:30</time><span class="journal__quoi">Cash flow forecast<span class="journal__note">Coming up</span></span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span></li>
+              <li class="journal__ligne est-fait"><time datetime="08:30">08:30</time><span class="journal__quoi">Quotes prepared</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
+              <li class="journal__ligne est-fait"><time datetime="09:15">09:15</time><span class="journal__quoi">Sales invoices raised</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
+              <li class="journal__ligne est-fait"><time datetime="10:30">10:30</time><span class="journal__quoi">Overdue invoices chased</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
+              <li class="journal__ligne est-fait"><time datetime="11:30">11:30</time><span class="journal__quoi">Bank accounts reconciled</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span><span class="sr">Done</span></li>
+              <li class="journal__ligne"><time datetime="12:30">12:30</time><span class="journal__quoi">Lunch with a key client</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span></li>
+              <li class="journal__ligne"><time datetime="14:30">14:30</time><span class="journal__quoi">Quotes reviewed and sent</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span></li>
+              <li class="journal__ligne"><time datetime="16:30">16:30</time><span class="journal__quoi">Team catch-up</span><span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span></li>
             </ol>
           </div>
         </div>
@@ -778,7 +783,7 @@ html.logos-ouverts { overflow: hidden; }
       <div class="grille sec__tete revele">
         <p class="surtitre">The problem</p>
         <h2 id="titre-constat">Every founder knows this moment.</h2>
-        <p class="chapo">The business grows faster than its organisation. Spreadsheets no longer cope, and an enterprise ERP would be overkill. So you end up doing three jobs that are not yours.</p>
+        <p class="chapo">The business grows faster than its organisation. Spreadsheets no longer cope, and an expensive enterprise ERP would be overkill. So you end up doing three jobs that are not yours.</p>
       </div>
       <ul class="grille roles" role="list">
         <li class="role revele">
@@ -801,7 +806,7 @@ html.logos-ouverts { overflow: hidden; }
         </li>
         <li class="role revele" style="--retard:.16s">
           <h3>Treasurer</h3>
-          <p>You watch the bank balance and keep track of tax due.</p>
+          <p>You work out, roughly, how much you can afford to spend.</p>
           <div class="role__choix est-fait">
             <span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span>
             <span class="role__etat" aria-hidden="true"><span class="si-non">Still you</span><span class="si-oui">Justdoo takes care of it</span></span>
@@ -811,7 +816,7 @@ html.logos-ouverts { overflow: hidden; }
       </ul>
       <div class="grille constat__chute">
         <div class="constat__mots revele">
-          <p class="constat__phrase">Every hour spent reconciling invoices is an hour not spent on your customers, your product or your growth.</p>
+          <p class="constat__phrase">Every hour spent chasing payments is an hour not spent on your customers, your product or your growth.</p>
           <p class="constat__suite">It is a rite of passage almost every founder has lived through. You do not have to stay stuck in it.</p>
         </div>
         <figure class="visuel visuel--portrait constat__visuel revele" style="--retard:.1s">
@@ -917,7 +922,7 @@ html.logos-ouverts { overflow: hidden; }
             </div>
             <h3>Odoo</h3>
             <p class="service__promesse">Your whole operation in one system.</p>
-            <p class="service__texte">Sales, purchasing, stock, invoicing, accounting: Odoo brings together what you currently track across several tools and spreadsheets.</p>
+            <p class="service__texte">Sales, purchasing, stock, invoicing, accounting, planning, manufacturing and much more: Odoo brings together what you currently track across several tools and spreadsheets.</p>
             <p class="service__quand"><strong>Right for you if</strong> your spreadsheets can no longer keep up with the business.</p>
             <ul class="options" role="list">
               <li><label class="option" id="option-odoo-audit">
@@ -936,7 +941,6 @@ html.logos-ouverts { overflow: hidden; }
                 <span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span>
               </label></li>
             </ul>
-            <p class="service__avec">With <a href="https://tadoo.io/en/" target="_blank" rel="noopener" aria-label="Tadoo, external site, opens in a new tab">Tadoo</a>, a specialist Odoo integrator.</p>
           </div>
         </li>
 
@@ -944,8 +948,9 @@ html.logos-ouverts { overflow: hidden; }
           <figure class="visuel">
             <img data-jeu="vivant" src="../assets/visuels/ia.webp?v=2" alt="The veins of a leaf seen up close, a network of violet and orange." width="1411" height="941" loading="lazy">
             <img data-jeu="personnages" src="../assets/visuels/personnages-ia.webp" alt="A trainer shows a screen to two colleagues sitting side by side, all three smiling." width="1536" height="1024" loading="lazy">
-            <!-- Écran dessiné : une facture fournisseur dont trois champs sont lus, et le panneau de l'assistant. -->
-            <svg class="ecran" id="ecran-ia" data-jeu="solution" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Example screen: a supplier invoice with three fields picked out, and an assistant offering to approve a reminder it has drafted.">
+            <!-- Écran dessiné : l'assistant personnel, branché sur quatre sources, reçoit une demande du dirigeant
+                 (maquette de Youcef, retour Review P7 n° 26). -->
+            <svg class="ecran" id="ecran-ia" data-jeu="solution" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Example screen: a personal assistant connected to emails and calendar, Odoo, documents and the internet, asked to prepare a commercial proposal and wait for your approval before sending it.">
               <rect class="e-vif" width="600" height="400"/>
               <g data-fond="--papier">
                 <rect class="e-cadre" x="28" y="28" width="180" height="344" rx="8"/>
@@ -953,31 +958,32 @@ html.logos-ouverts { overflow: hidden; }
                 <path class="e-barre e-barre--forte" d="M86 51h76a4 4 0 0 1 0 8h-76a4 4 0 0 1 0-8Z"/>
                 <path class="e-barre" d="M86 66h48a4 4 0 0 1 0 8h-48a4 4 0 0 1 0-8ZM48 346h96a4 4 0 0 1 0 8h-96a4 4 0 0 1 0-8Z"/>
                 <path class="e-filet" d="M44 98H192"/>
-                <text x="44" y="131" class="et-22">Supplier</text>
-                <text x="44" y="211" class="et-22">Amount</text>
-                <text x="44" y="291" class="et-22">Due date</text>
-                <rect class="e-champ" x="44" y="141" width="148" height="30" rx="6"/>
-                <rect class="e-champ" x="44" y="221" width="148" height="30" rx="6"/>
-                <rect class="e-champ" x="44" y="301" width="148" height="30" rx="6"/>
-                <path class="e-barre e-barre--forte" d="M58 152h88a4 4 0 0 1 0 8h-88a4 4 0 0 1 0-8ZM58 232h50a4 4 0 0 1 0 8h-50a4 4 0 0 1 0-8ZM58 312h68a4 4 0 0 1 0 8h-68a4 4 0 0 1 0-8Z"/>
+                <!-- Les quatre sources de l'assistant. -->
+                <rect class="e-champ" x="44" y="114" width="148" height="64" rx="6"/>
+                <rect class="e-champ" x="44" y="190" width="148" height="40" rx="6"/>
+                <rect class="e-champ" x="44" y="242" width="148" height="40" rx="6"/>
+                <rect class="e-champ" x="44" y="294" width="148" height="40" rx="6"/>
+                <g data-fond="--actif">
+                  <text x="56" y="140" class="et-moyen et-22">Emails &amp;</text>
+                  <text x="56" y="166" class="et-moyen et-22">calendar</text>
+                  <text x="56" y="218" class="et-moyen et-22">Odoo</text>
+                  <text x="56" y="270" class="et-moyen et-22">Documents</text>
+                  <text x="56" y="322" class="et-moyen et-22">Internet</text>
+                </g>
                 <rect class="e-cadre" x="236" y="28" width="336" height="344" rx="14"/>
                 <rect class="e-encre" x="256" y="48" width="41.4" height="22" rx="11"/>
                 <circle class="e-anneau" cx="267" cy="59" r="6" stroke-width="3"/>
                 <circle class="e-accent" cx="286.4" cy="59" r="7.5"/>
-                <text x="308" y="67" class="et-titre et-24">Assistant</text>
-                <rect class="e-actif" x="252" y="86" width="284" height="105" rx="12"/>
-                <!-- Les trois champs lus se rejoignent et arrivent sur le message qui parle de la facture. -->
-                <path class="e-trait" d="M192 156H222M192 236H222M192 316H216a6 6 0 0 0 6-6V144a6 6 0 0 1 6-6H252"/>
+                <text x="308" y="67" class="et-titre et-24">Personal assistant</text>
+                <rect class="e-actif" x="252" y="86" width="296" height="132" rx="12"/>
+                <!-- Les quatre sources se rejoignent et arrivent sur la demande. -->
+                <path class="e-trait" d="M192 146H222M192 210H222M192 262H222M192 314H216a6 6 0 0 0 6-6V144a6 6 0 0 1 6-6H252"/>
                 <circle class="e-encre" cx="252" cy="138" r="5"/>
                 <g data-fond="--actif">
-                  <text x="270" y="117" class="et-moyen et-22">Supplier invoice</text>
-                  <text x="270" y="144" class="et-moyen et-22">recognised and matched</text>
-                  <text x="270" y="171" class="et-moyen et-22">to its order.</text>
-                </g>
-                <rect class="e-actif" x="252" y="201" width="264" height="78" rx="12"/>
-                <g data-fond="--actif">
-                  <text x="270" y="232" class="et-moyen et-22">Reminder drafted for</text>
-                  <text x="270" y="259" class="et-moyen et-22">3 overdue customers.</text>
+                  <text x="270" y="117" class="et-moyen et-22">Prepare a commercial</text>
+                  <text x="270" y="144" class="et-moyen et-22">proposal and wait for</text>
+                  <text x="270" y="171" class="et-moyen et-22">my approval before</text>
+                  <text x="270" y="198" class="et-moyen et-22">you send it.</text>
                 </g>
                 <rect class="e-encre" x="252" y="293" width="146" height="44" rx="22"/>
                 <text x="325" y="322" class="et-gras et-clair et-mil et-22" data-fond="--encre">Approve</text>
@@ -1015,7 +1021,6 @@ html.logos-ouverts { overflow: hidden; }
                 <span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span>
               </label></li>
             </ul>
-            <p class="service__avec">With Porte&nbsp;7, a digital and AI agency.</p>
           </div>
         </li>
 
@@ -1086,7 +1091,6 @@ html.logos-ouverts { overflow: hidden; }
                 <span class="bascule" aria-hidden="true"><span class="bascule__o"></span><span class="bascule__point"></span></span>
               </label></li>
             </ul>
-            <p class="service__avec">Monthly fee. No payment goes out without your approval.</p>
           </div>
         </li>
       </ul>
@@ -1113,14 +1117,14 @@ html.logos-ouverts { overflow: hidden; }
       <div class="grille portugal">
         <figure class="carte revele">
           <div class="carte__cadre" id="carte-europe">
-            <!--carte:debut--><svg class="carte__svg" viewBox="0 0 479 489" role="img" aria-labelledby="carte-titre carte-desc" fill="none" stroke-linecap="round" stroke-width="7.0"><title id="carte-titre">Map of Western Europe</title><desc id="carte-desc">Portugal, home to the Justdoo service centre, is highlighted. London, where Empakt has its head office, and Paris are marked.</desc><path class="carte__terre" d="M78.0 6.0h.01M90.0 6.0h.01M102.0 6.0h.01M114.0 6.0h.01M126.0 6.0h.01M138.0 6.0h.01M210.0 6.0h.01M222.0 6.0h.01M234.0 6.0h.01M246.0 6.0h.01M258.0 6.0h.01M270.0 6.0h.01M282.0 6.0h.01M294.0 6.0h.01M306.0 6.0h.01M318.0 6.0h.01M330.0 6.0h.01M402.0 6.0h.01M414.0 6.0h.01M426.0 6.0h.01M438.0 6.0h.01M450.0 6.0h.01M462.0 6.0h.01M474.0 6.0h.01M84.0 16.4h.01M96.0 16.4h.01M108.0 16.4h.01M120.0 16.4h.01M192.0 16.4h.01M204.0 16.4h.01M216.0 16.4h.01M228.0 16.4h.01M240.0 16.4h.01M252.0 16.4h.01M264.0 16.4h.01M276.0 16.4h.01M288.0 16.4h.01M300.0 16.4h.01M312.0 16.4h.01M324.0 16.4h.01M384.0 16.4h.01M396.0 16.4h.01M408.0 16.4h.01M420.0 16.4h.01M432.0 16.4h.01M444.0 16.4h.01M456.0 16.4h.01M468.0 16.4h.01M246.0 26.8h.01M258.0 26.8h.01M270.0 26.8h.01M282.0 26.8h.01M294.0 26.8h.01M306.0 26.8h.01M318.0 26.8h.01M378.0 26.8h.01M390.0 26.8h.01M402.0 26.8h.01M414.0 26.8h.01M426.0 26.8h.01M438.0 26.8h.01M450.0 26.8h.01M462.0 26.8h.01M474.0 26.8h.01M216.0 37.2h.01M228.0 37.2h.01M240.0 37.2h.01M252.0 37.2h.01M264.0 37.2h.01M276.0 37.2h.01M288.0 37.2h.01M300.0 37.2h.01M312.0 37.2h.01M324.0 37.2h.01M360.0 37.2h.01M372.0 37.2h.01M384.0 37.2h.01M396.0 37.2h.01M408.0 37.2h.01M420.0 37.2h.01M432.0 37.2h.01M444.0 37.2h.01M456.0 37.2h.01M468.0 37.2h.01M210.0 47.6h.01M222.0 47.6h.01M234.0 47.6h.01M246.0 47.6h.01M258.0 47.6h.01M342.0 47.6h.01M354.0 47.6h.01M366.0 47.6h.01M378.0 47.6h.01M390.0 47.6h.01M402.0 47.6h.01M414.0 47.6h.01M426.0 47.6h.01M438.0 47.6h.01M450.0 47.6h.01M462.0 47.6h.01M474.0 47.6h.01M192.0 58.0h.01M204.0 58.0h.01M216.0 58.0h.01M336.0 58.0h.01M348.0 58.0h.01M360.0 58.0h.01M372.0 58.0h.01M384.0 58.0h.01M396.0 58.0h.01M408.0 58.0h.01M420.0 58.0h.01M432.0 58.0h.01M444.0 58.0h.01M456.0 58.0h.01M468.0 58.0h.01M186.0 68.4h.01M330.0 68.4h.01M342.0 68.4h.01M354.0 68.4h.01M366.0 68.4h.01M378.0 68.4h.01M390.0 68.4h.01M402.0 68.4h.01M414.0 68.4h.01M426.0 68.4h.01M438.0 68.4h.01M450.0 68.4h.01M462.0 68.4h.01M474.0 68.4h.01M264.0 78.7h.01M312.0 78.7h.01M324.0 78.7h.01M336.0 78.7h.01M348.0 78.7h.01M360.0 78.7h.01M372.0 78.7h.01M384.0 78.7h.01M396.0 78.7h.01M408.0 78.7h.01M420.0 78.7h.01M432.0 78.7h.01M444.0 78.7h.01M456.0 78.7h.01M468.0 78.7h.01M270.0 89.1h.01M282.0 89.1h.01M306.0 89.1h.01M318.0 89.1h.01M330.0 89.1h.01M342.0 89.1h.01M354.0 89.1h.01M366.0 89.1h.01M378.0 89.1h.01M390.0 89.1h.01M402.0 89.1h.01M414.0 89.1h.01M426.0 89.1h.01M438.0 89.1h.01M450.0 89.1h.01M462.0 89.1h.01M474.0 89.1h.01M276.0 99.5h.01M288.0 99.5h.01M300.0 99.5h.01M312.0 99.5h.01M324.0 99.5h.01M336.0 99.5h.01M348.0 99.5h.01M360.0 99.5h.01M372.0 99.5h.01M384.0 99.5h.01M396.0 99.5h.01M408.0 99.5h.01M420.0 99.5h.01M432.0 99.5h.01M444.0 99.5h.01M456.0 99.5h.01M468.0 99.5h.01M210.0 109.9h.01M222.0 109.9h.01M234.0 109.9h.01M258.0 109.9h.01M270.0 109.9h.01M282.0 109.9h.01M294.0 109.9h.01M306.0 109.9h.01M318.0 109.9h.01M330.0 109.9h.01M342.0 109.9h.01M354.0 109.9h.01M366.0 109.9h.01M378.0 109.9h.01M390.0 109.9h.01M402.0 109.9h.01M414.0 109.9h.01M426.0 109.9h.01M438.0 109.9h.01M450.0 109.9h.01M462.0 109.9h.01M474.0 109.9h.01M204.0 120.3h.01M216.0 120.3h.01M228.0 120.3h.01M240.0 120.3h.01M252.0 120.3h.01M264.0 120.3h.01M276.0 120.3h.01M288.0 120.3h.01M300.0 120.3h.01M312.0 120.3h.01M324.0 120.3h.01M336.0 120.3h.01M348.0 120.3h.01M360.0 120.3h.01M372.0 120.3h.01M384.0 120.3h.01M396.0 120.3h.01M408.0 120.3h.01M420.0 120.3h.01M432.0 120.3h.01M444.0 120.3h.01M456.0 120.3h.01M468.0 120.3h.01M210.0 130.7h.01M222.0 130.7h.01M234.0 130.7h.01M246.0 130.7h.01M258.0 130.7h.01M270.0 130.7h.01M282.0 130.7h.01M294.0 130.7h.01M306.0 130.7h.01M318.0 130.7h.01M330.0 130.7h.01M342.0 130.7h.01M354.0 130.7h.01M366.0 130.7h.01M378.0 130.7h.01M390.0 130.7h.01M402.0 130.7h.01M414.0 130.7h.01M426.0 130.7h.01M438.0 130.7h.01M450.0 130.7h.01M462.0 130.7h.01M474.0 130.7h.01M240.0 141.1h.01M252.0 141.1h.01M264.0 141.1h.01M276.0 141.1h.01M288.0 141.1h.01M300.0 141.1h.01M312.0 141.1h.01M324.0 141.1h.01M336.0 141.1h.01M348.0 141.1h.01M360.0 141.1h.01M372.0 141.1h.01M384.0 141.1h.01M396.0 141.1h.01M408.0 141.1h.01M420.0 141.1h.01M432.0 141.1h.01M444.0 141.1h.01M456.0 141.1h.01M468.0 141.1h.01M258.0 151.5h.01M270.0 151.5h.01M282.0 151.5h.01M294.0 151.5h.01M306.0 151.5h.01M318.0 151.5h.01M330.0 151.5h.01M342.0 151.5h.01M354.0 151.5h.01M366.0 151.5h.01M378.0 151.5h.01M390.0 151.5h.01M402.0 151.5h.01M414.0 151.5h.01M426.0 151.5h.01M438.0 151.5h.01M450.0 151.5h.01M462.0 151.5h.01M474.0 151.5h.01M264.0 161.9h.01M276.0 161.9h.01M288.0 161.9h.01M300.0 161.9h.01M312.0 161.9h.01M324.0 161.9h.01M336.0 161.9h.01M348.0 161.9h.01M360.0 161.9h.01M372.0 161.9h.01M384.0 161.9h.01M396.0 161.9h.01M408.0 161.9h.01M420.0 161.9h.01M432.0 161.9h.01M444.0 161.9h.01M456.0 161.9h.01M468.0 161.9h.01M270.0 172.3h.01M282.0 172.3h.01M294.0 172.3h.01M306.0 172.3h.01M318.0 172.3h.01M330.0 172.3h.01M342.0 172.3h.01M354.0 172.3h.01M366.0 172.3h.01M378.0 172.3h.01M390.0 172.3h.01M402.0 172.3h.01M414.0 172.3h.01M426.0 172.3h.01M438.0 172.3h.01M450.0 172.3h.01M462.0 172.3h.01M474.0 172.3h.01M288.0 182.7h.01M300.0 182.7h.01M312.0 182.7h.01M324.0 182.7h.01M336.0 182.7h.01M348.0 182.7h.01M360.0 182.7h.01M372.0 182.7h.01M384.0 182.7h.01M396.0 182.7h.01M408.0 182.7h.01M420.0 182.7h.01M432.0 182.7h.01M444.0 182.7h.01M456.0 182.7h.01M468.0 182.7h.01M282.0 193.1h.01M294.0 193.1h.01M306.0 193.1h.01M318.0 193.1h.01M330.0 193.1h.01M342.0 193.1h.01M354.0 193.1h.01M366.0 193.1h.01M378.0 193.1h.01M390.0 193.1h.01M402.0 193.1h.01M414.0 193.1h.01M426.0 193.1h.01M438.0 193.1h.01M450.0 193.1h.01M462.0 193.1h.01M474.0 193.1h.01M288.0 203.5h.01M300.0 203.5h.01M312.0 203.5h.01M324.0 203.5h.01M336.0 203.5h.01M348.0 203.5h.01M360.0 203.5h.01M372.0 203.5h.01M384.0 203.5h.01M396.0 203.5h.01M408.0 203.5h.01M420.0 203.5h.01M432.0 203.5h.01M444.0 203.5h.01M456.0 203.5h.01M468.0 203.5h.01M282.0 213.8h.01M294.0 213.8h.01M306.0 213.8h.01M318.0 213.8h.01M330.0 213.8h.01M342.0 213.8h.01M354.0 213.8h.01M366.0 213.8h.01M378.0 213.8h.01M390.0 213.8h.01M402.0 213.8h.01M414.0 213.8h.01M426.0 213.8h.01M438.0 213.8h.01M450.0 213.8h.01M462.0 213.8h.01M474.0 213.8h.01M276.0 224.2h.01M288.0 224.2h.01M300.0 224.2h.01M312.0 224.2h.01M324.0 224.2h.01M336.0 224.2h.01M348.0 224.2h.01M360.0 224.2h.01M372.0 224.2h.01M384.0 224.2h.01M396.0 224.2h.01M408.0 224.2h.01M420.0 224.2h.01M432.0 224.2h.01M444.0 224.2h.01M456.0 224.2h.01M468.0 224.2h.01M282.0 234.6h.01M294.0 234.6h.01M306.0 234.6h.01M318.0 234.6h.01M330.0 234.6h.01M342.0 234.6h.01M354.0 234.6h.01M366.0 234.6h.01M378.0 234.6h.01M390.0 234.6h.01M402.0 234.6h.01M414.0 234.6h.01M426.0 234.6h.01M438.0 234.6h.01M450.0 234.6h.01M462.0 234.6h.01M474.0 234.6h.01M276.0 245.0h.01M288.0 245.0h.01M300.0 245.0h.01M312.0 245.0h.01M324.0 245.0h.01M336.0 245.0h.01M348.0 245.0h.01M360.0 245.0h.01M372.0 245.0h.01M384.0 245.0h.01M396.0 245.0h.01M408.0 245.0h.01M420.0 245.0h.01M432.0 245.0h.01M444.0 245.0h.01M456.0 245.0h.01M468.0 245.0h.01M282.0 255.4h.01M294.0 255.4h.01M306.0 255.4h.01M318.0 255.4h.01M330.0 255.4h.01M342.0 255.4h.01M354.0 255.4h.01M366.0 255.4h.01M378.0 255.4h.01M390.0 255.4h.01M402.0 255.4h.01M414.0 255.4h.01M426.0 255.4h.01M438.0 255.4h.01M450.0 255.4h.01M462.0 255.4h.01M132.0 265.8h.01M144.0 265.8h.01M156.0 265.8h.01M168.0 265.8h.01M180.0 265.8h.01M276.0 265.8h.01M288.0 265.8h.01M300.0 265.8h.01M312.0 265.8h.01M324.0 265.8h.01M336.0 265.8h.01M348.0 265.8h.01M360.0 265.8h.01M372.0 265.8h.01M408.0 265.8h.01M420.0 265.8h.01M432.0 265.8h.01M444.0 265.8h.01M114.0 276.2h.01M126.0 276.2h.01M138.0 276.2h.01M150.0 276.2h.01M162.0 276.2h.01M174.0 276.2h.01M186.0 276.2h.01M198.0 276.2h.01M210.0 276.2h.01M222.0 276.2h.01M234.0 276.2h.01M246.0 276.2h.01M258.0 276.2h.01M270.0 276.2h.01M282.0 276.2h.01M294.0 276.2h.01M306.0 276.2h.01M318.0 276.2h.01M330.0 276.2h.01M342.0 276.2h.01M354.0 276.2h.01M366.0 276.2h.01M108.0 286.6h.01M120.0 286.6h.01M132.0 286.6h.01M144.0 286.6h.01M156.0 286.6h.01M168.0 286.6h.01M180.0 286.6h.01M192.0 286.6h.01M204.0 286.6h.01M216.0 286.6h.01M228.0 286.6h.01M240.0 286.6h.01M252.0 286.6h.01M264.0 286.6h.01M276.0 286.6h.01M288.0 286.6h.01M300.0 286.6h.01M312.0 286.6h.01M324.0 286.6h.01M336.0 286.6h.01M348.0 286.6h.01M360.0 286.6h.01M114.0 297.0h.01M126.0 297.0h.01M138.0 297.0h.01M150.0 297.0h.01M162.0 297.0h.01M174.0 297.0h.01M186.0 297.0h.01M198.0 297.0h.01M210.0 297.0h.01M222.0 297.0h.01M234.0 297.0h.01M246.0 297.0h.01M258.0 297.0h.01M270.0 297.0h.01M282.0 297.0h.01M294.0 297.0h.01M306.0 297.0h.01M318.0 297.0h.01M330.0 297.0h.01M342.0 297.0h.01M354.0 297.0h.01M366.0 297.0h.01M132.0 307.4h.01M144.0 307.4h.01M156.0 307.4h.01M168.0 307.4h.01M180.0 307.4h.01M192.0 307.4h.01M204.0 307.4h.01M216.0 307.4h.01M228.0 307.4h.01M240.0 307.4h.01M252.0 307.4h.01M264.0 307.4h.01M276.0 307.4h.01M288.0 307.4h.01M300.0 307.4h.01M312.0 307.4h.01M324.0 307.4h.01M336.0 307.4h.01M348.0 307.4h.01M360.0 307.4h.01M174.0 317.8h.01M186.0 317.8h.01M198.0 317.8h.01M210.0 317.8h.01M222.0 317.8h.01M234.0 317.8h.01M246.0 317.8h.01M258.0 317.8h.01M270.0 317.8h.01M282.0 317.8h.01M294.0 317.8h.01M306.0 317.8h.01M318.0 317.8h.01M330.0 317.8h.01M342.0 317.8h.01M354.0 317.8h.01M168.0 328.2h.01M180.0 328.2h.01M192.0 328.2h.01M204.0 328.2h.01M216.0 328.2h.01M228.0 328.2h.01M240.0 328.2h.01M252.0 328.2h.01M264.0 328.2h.01M276.0 328.2h.01M288.0 328.2h.01M300.0 328.2h.01M312.0 328.2h.01M324.0 328.2h.01M336.0 328.2h.01M348.0 328.2h.01M162.0 338.6h.01M174.0 338.6h.01M186.0 338.6h.01M198.0 338.6h.01M210.0 338.6h.01M222.0 338.6h.01M234.0 338.6h.01M246.0 338.6h.01M258.0 338.6h.01M270.0 338.6h.01M282.0 338.6h.01M294.0 338.6h.01M306.0 338.6h.01M318.0 338.6h.01M156.0 348.9h.01M168.0 348.9h.01M180.0 348.9h.01M192.0 348.9h.01M204.0 348.9h.01M216.0 348.9h.01M228.0 348.9h.01M240.0 348.9h.01M252.0 348.9h.01M264.0 348.9h.01M276.0 348.9h.01M288.0 348.9h.01M300.0 348.9h.01M312.0 348.9h.01M162.0 359.3h.01M174.0 359.3h.01M186.0 359.3h.01M198.0 359.3h.01M210.0 359.3h.01M222.0 359.3h.01M234.0 359.3h.01M246.0 359.3h.01M258.0 359.3h.01M270.0 359.3h.01M282.0 359.3h.01M294.0 359.3h.01M306.0 359.3h.01M156.0 369.7h.01M168.0 369.7h.01M180.0 369.7h.01M192.0 369.7h.01M204.0 369.7h.01M216.0 369.7h.01M228.0 369.7h.01M240.0 369.7h.01M252.0 369.7h.01M264.0 369.7h.01M276.0 369.7h.01M288.0 369.7h.01M300.0 369.7h.01M150.0 380.1h.01M162.0 380.1h.01M174.0 380.1h.01M186.0 380.1h.01M198.0 380.1h.01M210.0 380.1h.01M222.0 380.1h.01M234.0 380.1h.01M246.0 380.1h.01M258.0 380.1h.01M270.0 380.1h.01M282.0 380.1h.01M294.0 380.1h.01M366.0 380.1h.01M156.0 390.5h.01M168.0 390.5h.01M180.0 390.5h.01M192.0 390.5h.01M204.0 390.5h.01M216.0 390.5h.01M228.0 390.5h.01M240.0 390.5h.01M252.0 390.5h.01M264.0 390.5h.01M276.0 390.5h.01M288.0 390.5h.01M162.0 400.9h.01M174.0 400.9h.01M186.0 400.9h.01M198.0 400.9h.01M210.0 400.9h.01M222.0 400.9h.01M234.0 400.9h.01M246.0 400.9h.01M258.0 400.9h.01M270.0 400.9h.01M282.0 400.9h.01M294.0 400.9h.01M330.0 400.9h.01M156.0 411.3h.01M168.0 411.3h.01M180.0 411.3h.01M192.0 411.3h.01M204.0 411.3h.01M216.0 411.3h.01M228.0 411.3h.01M240.0 411.3h.01M252.0 411.3h.01M264.0 411.3h.01M276.0 411.3h.01M288.0 411.3h.01M300.0 411.3h.01M150.0 421.7h.01M162.0 421.7h.01M174.0 421.7h.01M186.0 421.7h.01M198.0 421.7h.01M210.0 421.7h.01M222.0 421.7h.01M234.0 421.7h.01M246.0 421.7h.01M258.0 421.7h.01M270.0 421.7h.01M282.0 421.7h.01M156.0 432.1h.01M168.0 432.1h.01M180.0 432.1h.01M192.0 432.1h.01M204.0 432.1h.01M216.0 432.1h.01M228.0 432.1h.01M240.0 432.1h.01M252.0 432.1h.01M264.0 432.1h.01M276.0 432.1h.01M150.0 442.5h.01M162.0 442.5h.01M174.0 442.5h.01M186.0 442.5h.01M198.0 442.5h.01M210.0 442.5h.01M222.0 442.5h.01M234.0 442.5h.01M246.0 442.5h.01M258.0 442.5h.01M270.0 442.5h.01M144.0 452.9h.01M156.0 452.9h.01M168.0 452.9h.01M180.0 452.9h.01M192.0 452.9h.01M204.0 452.9h.01M216.0 452.9h.01M228.0 452.9h.01M240.0 452.9h.01M252.0 452.9h.01M174.0 463.3h.01M186.0 463.3h.01M198.0 463.3h.01M210.0 463.3h.01M222.0 463.3h.01M234.0 463.3h.01M246.0 463.3h.01M258.0 463.3h.01M168.0 473.7h.01M180.0 473.7h.01M192.0 473.7h.01M174.0 484.0h.01M186.0 484.0h.01"/><path class="carte__pt" d="M120.0 307.4h.01M114.0 317.8h.01M126.0 317.8h.01M138.0 317.8h.01M150.0 317.8h.01M162.0 317.8h.01M120.0 328.2h.01M132.0 328.2h.01M144.0 328.2h.01M156.0 328.2h.01M126.0 338.6h.01M138.0 338.6h.01M150.0 338.6h.01M120.0 348.9h.01M132.0 348.9h.01M144.0 348.9h.01M114.0 359.3h.01M126.0 359.3h.01M138.0 359.3h.01M150.0 359.3h.01M120.0 369.7h.01M132.0 369.7h.01M144.0 369.7h.01M114.0 380.1h.01M126.0 380.1h.01M138.0 380.1h.01M108.0 390.5h.01M120.0 390.5h.01M132.0 390.5h.01M144.0 390.5h.01M102.0 400.9h.01M114.0 400.9h.01M126.0 400.9h.01M138.0 400.9h.01M150.0 400.9h.01M108.0 411.3h.01M120.0 411.3h.01M132.0 411.3h.01M144.0 411.3h.01M114.0 421.7h.01M126.0 421.7h.01M138.0 421.7h.01M120.0 432.1h.01M132.0 432.1h.01M144.0 432.1h.01M114.0 442.5h.01M126.0 442.5h.01M138.0 442.5h.01M120.0 452.9h.01M132.0 452.9h.01"/><g class="carte__reperes" stroke-width="1.6"><circle cx="299.5" cy="23.7" r="6.5"/><circle cx="352.8" cy="103.2" r="6.5"/></g></svg><!--carte:fin-->
+            <!--carte:debut--><svg class="carte__svg" viewBox="0 0 479 489" role="img" aria-labelledby="carte-titre carte-desc" fill="none" stroke-linecap="round" stroke-width="7.0"><title id="carte-titre">Map of Western Europe</title><desc id="carte-desc">Portugal, home to the Justdoo service centre, is highlighted. London, where empakt has its head office, and Paris are marked.</desc><path class="carte__terre" d="M78.0 6.0h.01M90.0 6.0h.01M102.0 6.0h.01M114.0 6.0h.01M126.0 6.0h.01M138.0 6.0h.01M210.0 6.0h.01M222.0 6.0h.01M234.0 6.0h.01M246.0 6.0h.01M258.0 6.0h.01M270.0 6.0h.01M282.0 6.0h.01M294.0 6.0h.01M306.0 6.0h.01M318.0 6.0h.01M330.0 6.0h.01M402.0 6.0h.01M414.0 6.0h.01M426.0 6.0h.01M438.0 6.0h.01M450.0 6.0h.01M462.0 6.0h.01M474.0 6.0h.01M84.0 16.4h.01M96.0 16.4h.01M108.0 16.4h.01M120.0 16.4h.01M192.0 16.4h.01M204.0 16.4h.01M216.0 16.4h.01M228.0 16.4h.01M240.0 16.4h.01M252.0 16.4h.01M264.0 16.4h.01M276.0 16.4h.01M288.0 16.4h.01M300.0 16.4h.01M312.0 16.4h.01M324.0 16.4h.01M384.0 16.4h.01M396.0 16.4h.01M408.0 16.4h.01M420.0 16.4h.01M432.0 16.4h.01M444.0 16.4h.01M456.0 16.4h.01M468.0 16.4h.01M246.0 26.8h.01M258.0 26.8h.01M270.0 26.8h.01M282.0 26.8h.01M294.0 26.8h.01M306.0 26.8h.01M318.0 26.8h.01M378.0 26.8h.01M390.0 26.8h.01M402.0 26.8h.01M414.0 26.8h.01M426.0 26.8h.01M438.0 26.8h.01M450.0 26.8h.01M462.0 26.8h.01M474.0 26.8h.01M216.0 37.2h.01M228.0 37.2h.01M240.0 37.2h.01M252.0 37.2h.01M264.0 37.2h.01M276.0 37.2h.01M288.0 37.2h.01M300.0 37.2h.01M312.0 37.2h.01M324.0 37.2h.01M360.0 37.2h.01M372.0 37.2h.01M384.0 37.2h.01M396.0 37.2h.01M408.0 37.2h.01M420.0 37.2h.01M432.0 37.2h.01M444.0 37.2h.01M456.0 37.2h.01M468.0 37.2h.01M210.0 47.6h.01M222.0 47.6h.01M234.0 47.6h.01M246.0 47.6h.01M258.0 47.6h.01M342.0 47.6h.01M354.0 47.6h.01M366.0 47.6h.01M378.0 47.6h.01M390.0 47.6h.01M402.0 47.6h.01M414.0 47.6h.01M426.0 47.6h.01M438.0 47.6h.01M450.0 47.6h.01M462.0 47.6h.01M474.0 47.6h.01M192.0 58.0h.01M204.0 58.0h.01M216.0 58.0h.01M336.0 58.0h.01M348.0 58.0h.01M360.0 58.0h.01M372.0 58.0h.01M384.0 58.0h.01M396.0 58.0h.01M408.0 58.0h.01M420.0 58.0h.01M432.0 58.0h.01M444.0 58.0h.01M456.0 58.0h.01M468.0 58.0h.01M186.0 68.4h.01M330.0 68.4h.01M342.0 68.4h.01M354.0 68.4h.01M366.0 68.4h.01M378.0 68.4h.01M390.0 68.4h.01M402.0 68.4h.01M414.0 68.4h.01M426.0 68.4h.01M438.0 68.4h.01M450.0 68.4h.01M462.0 68.4h.01M474.0 68.4h.01M264.0 78.7h.01M312.0 78.7h.01M324.0 78.7h.01M336.0 78.7h.01M348.0 78.7h.01M360.0 78.7h.01M372.0 78.7h.01M384.0 78.7h.01M396.0 78.7h.01M408.0 78.7h.01M420.0 78.7h.01M432.0 78.7h.01M444.0 78.7h.01M456.0 78.7h.01M468.0 78.7h.01M270.0 89.1h.01M282.0 89.1h.01M306.0 89.1h.01M318.0 89.1h.01M330.0 89.1h.01M342.0 89.1h.01M354.0 89.1h.01M366.0 89.1h.01M378.0 89.1h.01M390.0 89.1h.01M402.0 89.1h.01M414.0 89.1h.01M426.0 89.1h.01M438.0 89.1h.01M450.0 89.1h.01M462.0 89.1h.01M474.0 89.1h.01M276.0 99.5h.01M288.0 99.5h.01M300.0 99.5h.01M312.0 99.5h.01M324.0 99.5h.01M336.0 99.5h.01M348.0 99.5h.01M360.0 99.5h.01M372.0 99.5h.01M384.0 99.5h.01M396.0 99.5h.01M408.0 99.5h.01M420.0 99.5h.01M432.0 99.5h.01M444.0 99.5h.01M456.0 99.5h.01M468.0 99.5h.01M210.0 109.9h.01M222.0 109.9h.01M234.0 109.9h.01M258.0 109.9h.01M270.0 109.9h.01M282.0 109.9h.01M294.0 109.9h.01M306.0 109.9h.01M318.0 109.9h.01M330.0 109.9h.01M342.0 109.9h.01M354.0 109.9h.01M366.0 109.9h.01M378.0 109.9h.01M390.0 109.9h.01M402.0 109.9h.01M414.0 109.9h.01M426.0 109.9h.01M438.0 109.9h.01M450.0 109.9h.01M462.0 109.9h.01M474.0 109.9h.01M204.0 120.3h.01M216.0 120.3h.01M228.0 120.3h.01M240.0 120.3h.01M252.0 120.3h.01M264.0 120.3h.01M276.0 120.3h.01M288.0 120.3h.01M300.0 120.3h.01M312.0 120.3h.01M324.0 120.3h.01M336.0 120.3h.01M348.0 120.3h.01M360.0 120.3h.01M372.0 120.3h.01M384.0 120.3h.01M396.0 120.3h.01M408.0 120.3h.01M420.0 120.3h.01M432.0 120.3h.01M444.0 120.3h.01M456.0 120.3h.01M468.0 120.3h.01M210.0 130.7h.01M222.0 130.7h.01M234.0 130.7h.01M246.0 130.7h.01M258.0 130.7h.01M270.0 130.7h.01M282.0 130.7h.01M294.0 130.7h.01M306.0 130.7h.01M318.0 130.7h.01M330.0 130.7h.01M342.0 130.7h.01M354.0 130.7h.01M366.0 130.7h.01M378.0 130.7h.01M390.0 130.7h.01M402.0 130.7h.01M414.0 130.7h.01M426.0 130.7h.01M438.0 130.7h.01M450.0 130.7h.01M462.0 130.7h.01M474.0 130.7h.01M240.0 141.1h.01M252.0 141.1h.01M264.0 141.1h.01M276.0 141.1h.01M288.0 141.1h.01M300.0 141.1h.01M312.0 141.1h.01M324.0 141.1h.01M336.0 141.1h.01M348.0 141.1h.01M360.0 141.1h.01M372.0 141.1h.01M384.0 141.1h.01M396.0 141.1h.01M408.0 141.1h.01M420.0 141.1h.01M432.0 141.1h.01M444.0 141.1h.01M456.0 141.1h.01M468.0 141.1h.01M258.0 151.5h.01M270.0 151.5h.01M282.0 151.5h.01M294.0 151.5h.01M306.0 151.5h.01M318.0 151.5h.01M330.0 151.5h.01M342.0 151.5h.01M354.0 151.5h.01M366.0 151.5h.01M378.0 151.5h.01M390.0 151.5h.01M402.0 151.5h.01M414.0 151.5h.01M426.0 151.5h.01M438.0 151.5h.01M450.0 151.5h.01M462.0 151.5h.01M474.0 151.5h.01M264.0 161.9h.01M276.0 161.9h.01M288.0 161.9h.01M300.0 161.9h.01M312.0 161.9h.01M324.0 161.9h.01M336.0 161.9h.01M348.0 161.9h.01M360.0 161.9h.01M372.0 161.9h.01M384.0 161.9h.01M396.0 161.9h.01M408.0 161.9h.01M420.0 161.9h.01M432.0 161.9h.01M444.0 161.9h.01M456.0 161.9h.01M468.0 161.9h.01M270.0 172.3h.01M282.0 172.3h.01M294.0 172.3h.01M306.0 172.3h.01M318.0 172.3h.01M330.0 172.3h.01M342.0 172.3h.01M354.0 172.3h.01M366.0 172.3h.01M378.0 172.3h.01M390.0 172.3h.01M402.0 172.3h.01M414.0 172.3h.01M426.0 172.3h.01M438.0 172.3h.01M450.0 172.3h.01M462.0 172.3h.01M474.0 172.3h.01M288.0 182.7h.01M300.0 182.7h.01M312.0 182.7h.01M324.0 182.7h.01M336.0 182.7h.01M348.0 182.7h.01M360.0 182.7h.01M372.0 182.7h.01M384.0 182.7h.01M396.0 182.7h.01M408.0 182.7h.01M420.0 182.7h.01M432.0 182.7h.01M444.0 182.7h.01M456.0 182.7h.01M468.0 182.7h.01M282.0 193.1h.01M294.0 193.1h.01M306.0 193.1h.01M318.0 193.1h.01M330.0 193.1h.01M342.0 193.1h.01M354.0 193.1h.01M366.0 193.1h.01M378.0 193.1h.01M390.0 193.1h.01M402.0 193.1h.01M414.0 193.1h.01M426.0 193.1h.01M438.0 193.1h.01M450.0 193.1h.01M462.0 193.1h.01M474.0 193.1h.01M288.0 203.5h.01M300.0 203.5h.01M312.0 203.5h.01M324.0 203.5h.01M336.0 203.5h.01M348.0 203.5h.01M360.0 203.5h.01M372.0 203.5h.01M384.0 203.5h.01M396.0 203.5h.01M408.0 203.5h.01M420.0 203.5h.01M432.0 203.5h.01M444.0 203.5h.01M456.0 203.5h.01M468.0 203.5h.01M282.0 213.8h.01M294.0 213.8h.01M306.0 213.8h.01M318.0 213.8h.01M330.0 213.8h.01M342.0 213.8h.01M354.0 213.8h.01M366.0 213.8h.01M378.0 213.8h.01M390.0 213.8h.01M402.0 213.8h.01M414.0 213.8h.01M426.0 213.8h.01M438.0 213.8h.01M450.0 213.8h.01M462.0 213.8h.01M474.0 213.8h.01M276.0 224.2h.01M288.0 224.2h.01M300.0 224.2h.01M312.0 224.2h.01M324.0 224.2h.01M336.0 224.2h.01M348.0 224.2h.01M360.0 224.2h.01M372.0 224.2h.01M384.0 224.2h.01M396.0 224.2h.01M408.0 224.2h.01M420.0 224.2h.01M432.0 224.2h.01M444.0 224.2h.01M456.0 224.2h.01M468.0 224.2h.01M282.0 234.6h.01M294.0 234.6h.01M306.0 234.6h.01M318.0 234.6h.01M330.0 234.6h.01M342.0 234.6h.01M354.0 234.6h.01M366.0 234.6h.01M378.0 234.6h.01M390.0 234.6h.01M402.0 234.6h.01M414.0 234.6h.01M426.0 234.6h.01M438.0 234.6h.01M450.0 234.6h.01M462.0 234.6h.01M474.0 234.6h.01M276.0 245.0h.01M288.0 245.0h.01M300.0 245.0h.01M312.0 245.0h.01M324.0 245.0h.01M336.0 245.0h.01M348.0 245.0h.01M360.0 245.0h.01M372.0 245.0h.01M384.0 245.0h.01M396.0 245.0h.01M408.0 245.0h.01M420.0 245.0h.01M432.0 245.0h.01M444.0 245.0h.01M456.0 245.0h.01M468.0 245.0h.01M282.0 255.4h.01M294.0 255.4h.01M306.0 255.4h.01M318.0 255.4h.01M330.0 255.4h.01M342.0 255.4h.01M354.0 255.4h.01M366.0 255.4h.01M378.0 255.4h.01M390.0 255.4h.01M402.0 255.4h.01M414.0 255.4h.01M426.0 255.4h.01M438.0 255.4h.01M450.0 255.4h.01M462.0 255.4h.01M132.0 265.8h.01M144.0 265.8h.01M156.0 265.8h.01M168.0 265.8h.01M180.0 265.8h.01M276.0 265.8h.01M288.0 265.8h.01M300.0 265.8h.01M312.0 265.8h.01M324.0 265.8h.01M336.0 265.8h.01M348.0 265.8h.01M360.0 265.8h.01M372.0 265.8h.01M408.0 265.8h.01M420.0 265.8h.01M432.0 265.8h.01M444.0 265.8h.01M114.0 276.2h.01M126.0 276.2h.01M138.0 276.2h.01M150.0 276.2h.01M162.0 276.2h.01M174.0 276.2h.01M186.0 276.2h.01M198.0 276.2h.01M210.0 276.2h.01M222.0 276.2h.01M234.0 276.2h.01M246.0 276.2h.01M258.0 276.2h.01M270.0 276.2h.01M282.0 276.2h.01M294.0 276.2h.01M306.0 276.2h.01M318.0 276.2h.01M330.0 276.2h.01M342.0 276.2h.01M354.0 276.2h.01M366.0 276.2h.01M108.0 286.6h.01M120.0 286.6h.01M132.0 286.6h.01M144.0 286.6h.01M156.0 286.6h.01M168.0 286.6h.01M180.0 286.6h.01M192.0 286.6h.01M204.0 286.6h.01M216.0 286.6h.01M228.0 286.6h.01M240.0 286.6h.01M252.0 286.6h.01M264.0 286.6h.01M276.0 286.6h.01M288.0 286.6h.01M300.0 286.6h.01M312.0 286.6h.01M324.0 286.6h.01M336.0 286.6h.01M348.0 286.6h.01M360.0 286.6h.01M114.0 297.0h.01M126.0 297.0h.01M138.0 297.0h.01M150.0 297.0h.01M162.0 297.0h.01M174.0 297.0h.01M186.0 297.0h.01M198.0 297.0h.01M210.0 297.0h.01M222.0 297.0h.01M234.0 297.0h.01M246.0 297.0h.01M258.0 297.0h.01M270.0 297.0h.01M282.0 297.0h.01M294.0 297.0h.01M306.0 297.0h.01M318.0 297.0h.01M330.0 297.0h.01M342.0 297.0h.01M354.0 297.0h.01M366.0 297.0h.01M132.0 307.4h.01M144.0 307.4h.01M156.0 307.4h.01M168.0 307.4h.01M180.0 307.4h.01M192.0 307.4h.01M204.0 307.4h.01M216.0 307.4h.01M228.0 307.4h.01M240.0 307.4h.01M252.0 307.4h.01M264.0 307.4h.01M276.0 307.4h.01M288.0 307.4h.01M300.0 307.4h.01M312.0 307.4h.01M324.0 307.4h.01M336.0 307.4h.01M348.0 307.4h.01M360.0 307.4h.01M174.0 317.8h.01M186.0 317.8h.01M198.0 317.8h.01M210.0 317.8h.01M222.0 317.8h.01M234.0 317.8h.01M246.0 317.8h.01M258.0 317.8h.01M270.0 317.8h.01M282.0 317.8h.01M294.0 317.8h.01M306.0 317.8h.01M318.0 317.8h.01M330.0 317.8h.01M342.0 317.8h.01M354.0 317.8h.01M168.0 328.2h.01M180.0 328.2h.01M192.0 328.2h.01M204.0 328.2h.01M216.0 328.2h.01M228.0 328.2h.01M240.0 328.2h.01M252.0 328.2h.01M264.0 328.2h.01M276.0 328.2h.01M288.0 328.2h.01M300.0 328.2h.01M312.0 328.2h.01M324.0 328.2h.01M336.0 328.2h.01M348.0 328.2h.01M162.0 338.6h.01M174.0 338.6h.01M186.0 338.6h.01M198.0 338.6h.01M210.0 338.6h.01M222.0 338.6h.01M234.0 338.6h.01M246.0 338.6h.01M258.0 338.6h.01M270.0 338.6h.01M282.0 338.6h.01M294.0 338.6h.01M306.0 338.6h.01M318.0 338.6h.01M156.0 348.9h.01M168.0 348.9h.01M180.0 348.9h.01M192.0 348.9h.01M204.0 348.9h.01M216.0 348.9h.01M228.0 348.9h.01M240.0 348.9h.01M252.0 348.9h.01M264.0 348.9h.01M276.0 348.9h.01M288.0 348.9h.01M300.0 348.9h.01M312.0 348.9h.01M162.0 359.3h.01M174.0 359.3h.01M186.0 359.3h.01M198.0 359.3h.01M210.0 359.3h.01M222.0 359.3h.01M234.0 359.3h.01M246.0 359.3h.01M258.0 359.3h.01M270.0 359.3h.01M282.0 359.3h.01M294.0 359.3h.01M306.0 359.3h.01M156.0 369.7h.01M168.0 369.7h.01M180.0 369.7h.01M192.0 369.7h.01M204.0 369.7h.01M216.0 369.7h.01M228.0 369.7h.01M240.0 369.7h.01M252.0 369.7h.01M264.0 369.7h.01M276.0 369.7h.01M288.0 369.7h.01M300.0 369.7h.01M150.0 380.1h.01M162.0 380.1h.01M174.0 380.1h.01M186.0 380.1h.01M198.0 380.1h.01M210.0 380.1h.01M222.0 380.1h.01M234.0 380.1h.01M246.0 380.1h.01M258.0 380.1h.01M270.0 380.1h.01M282.0 380.1h.01M294.0 380.1h.01M366.0 380.1h.01M156.0 390.5h.01M168.0 390.5h.01M180.0 390.5h.01M192.0 390.5h.01M204.0 390.5h.01M216.0 390.5h.01M228.0 390.5h.01M240.0 390.5h.01M252.0 390.5h.01M264.0 390.5h.01M276.0 390.5h.01M288.0 390.5h.01M162.0 400.9h.01M174.0 400.9h.01M186.0 400.9h.01M198.0 400.9h.01M210.0 400.9h.01M222.0 400.9h.01M234.0 400.9h.01M246.0 400.9h.01M258.0 400.9h.01M270.0 400.9h.01M282.0 400.9h.01M294.0 400.9h.01M330.0 400.9h.01M156.0 411.3h.01M168.0 411.3h.01M180.0 411.3h.01M192.0 411.3h.01M204.0 411.3h.01M216.0 411.3h.01M228.0 411.3h.01M240.0 411.3h.01M252.0 411.3h.01M264.0 411.3h.01M276.0 411.3h.01M288.0 411.3h.01M300.0 411.3h.01M150.0 421.7h.01M162.0 421.7h.01M174.0 421.7h.01M186.0 421.7h.01M198.0 421.7h.01M210.0 421.7h.01M222.0 421.7h.01M234.0 421.7h.01M246.0 421.7h.01M258.0 421.7h.01M270.0 421.7h.01M282.0 421.7h.01M156.0 432.1h.01M168.0 432.1h.01M180.0 432.1h.01M192.0 432.1h.01M204.0 432.1h.01M216.0 432.1h.01M228.0 432.1h.01M240.0 432.1h.01M252.0 432.1h.01M264.0 432.1h.01M276.0 432.1h.01M150.0 442.5h.01M162.0 442.5h.01M174.0 442.5h.01M186.0 442.5h.01M198.0 442.5h.01M210.0 442.5h.01M222.0 442.5h.01M234.0 442.5h.01M246.0 442.5h.01M258.0 442.5h.01M270.0 442.5h.01M144.0 452.9h.01M156.0 452.9h.01M168.0 452.9h.01M180.0 452.9h.01M192.0 452.9h.01M204.0 452.9h.01M216.0 452.9h.01M228.0 452.9h.01M240.0 452.9h.01M252.0 452.9h.01M174.0 463.3h.01M186.0 463.3h.01M198.0 463.3h.01M210.0 463.3h.01M222.0 463.3h.01M234.0 463.3h.01M246.0 463.3h.01M258.0 463.3h.01M168.0 473.7h.01M180.0 473.7h.01M192.0 473.7h.01M174.0 484.0h.01M186.0 484.0h.01"/><path class="carte__pt" d="M120.0 307.4h.01M114.0 317.8h.01M126.0 317.8h.01M138.0 317.8h.01M150.0 317.8h.01M162.0 317.8h.01M120.0 328.2h.01M132.0 328.2h.01M144.0 328.2h.01M156.0 328.2h.01M126.0 338.6h.01M138.0 338.6h.01M150.0 338.6h.01M120.0 348.9h.01M132.0 348.9h.01M144.0 348.9h.01M114.0 359.3h.01M126.0 359.3h.01M138.0 359.3h.01M150.0 359.3h.01M120.0 369.7h.01M132.0 369.7h.01M144.0 369.7h.01M114.0 380.1h.01M126.0 380.1h.01M138.0 380.1h.01M108.0 390.5h.01M120.0 390.5h.01M132.0 390.5h.01M144.0 390.5h.01M102.0 400.9h.01M114.0 400.9h.01M126.0 400.9h.01M138.0 400.9h.01M150.0 400.9h.01M108.0 411.3h.01M120.0 411.3h.01M132.0 411.3h.01M144.0 411.3h.01M114.0 421.7h.01M126.0 421.7h.01M138.0 421.7h.01M120.0 432.1h.01M132.0 432.1h.01M144.0 432.1h.01M114.0 442.5h.01M126.0 442.5h.01M138.0 442.5h.01M120.0 452.9h.01M132.0 452.9h.01"/><g class="carte__reperes" stroke-width="1.6"><circle cx="299.5" cy="23.7" r="6.5"/><circle cx="352.8" cy="103.2" r="6.5"/></g></svg><!--carte:fin-->
             <span class="carte__nom carte__nom--pt" aria-hidden="true">Portugal</span>
             <span class="carte__nom carte__nom--londres" aria-hidden="true">London</span>
             <span class="carte__nom carte__nom--paris" aria-hidden="true">Paris</span>
           </div>
           <figcaption>
             <span class="legende">Portugal, Justdoo service centre</span>
-            <span class="legende legende--anneau">London, Empakt head office</span>
+            <span class="legende legende--anneau">London, empakt head office</span>
           </figcaption>
         </figure>
         <div class="portugal__texte revele">
@@ -1158,26 +1162,25 @@ html.logos-ouverts { overflow: hidden; }
       </div>
       <div class="grille modes">
         <article class="mode revele">
-          <p class="mode__etiquette">Self-sufficient mode</p>
+          <p class="mode__etiquette">Core mode</p>
           <h3>We implement, your team runs it.</h3>
-          <p>We implement Odoo, train your staff and coach them until they are confident. After that, the tool is yours.</p>
+          <p>We implement Odoo, train your staff and coach them until they are confident.</p>
           <ul class="puces" role="list">
             <li>Odoo configured for your processes</li>
+            <li>Odoo hosting and maintenance</li>
             <li>A structured training programme</li>
-            <li>Coaching to self-sufficiency</li>
           </ul>
-          <p class="mode__prix"><span>Pricing</span>Project-based fee</p>
         </article>
         <article class="mode revele" style="--retard:.08s">
           <p class="mode__etiquette">Managed mode</p>
           <h3>We run it, you steer.</h3>
           <p>Our team takes on your admin cycles end to end, in your Odoo. You see everything, you approve what matters and you get your time back.</p>
+          <p class="mode__inclus">Everything in Core mode, plus the following:</p>
           <ul class="puces" role="list">
             <li>Sales, purchasing and cash flow cycles</li>
             <li>A team in Portugal, trained on Odoo</li>
             <li>Capacity that grows with you</li>
           </ul>
-          <p class="mode__prix"><span>Pricing</span>Monthly fee</p>
         </article>
       </div>
       <p class="modes__note revele">Choose the mode that suits your team. It can change as you grow.</p>
@@ -1190,12 +1193,12 @@ html.logos-ouverts { overflow: hidden; }
       <div class="grille empakt__haut">
         <div class="empakt__intro revele" id="empakt-intro">
           <p class="surtitre">Where we come from</p>
-          <h2 id="titre-empakt">Behind Justdoo stands Empakt.</h2>
-          <p class="chapo">Empakt is a transformation consultancy founded in 2019 and based in London. Its teams deliver complex programmes for organisations such as Vodafone, Ricoh and Vantage Towers. Justdoo brings that standard, and the values that go with it, within reach of SMEs.</p>
-          <p class="empakt__nom">The name Empakt is a portmanteau of <em>empathy</em> and <em>impact</em>.</p>
+          <h2 id="titre-empakt">Behind Justdoo stands empakt.</h2>
+          <p class="chapo">empakt is a transformation consultancy founded in 2019 and based in London. Its teams deliver complex programmes for organisations such as Vodafone, Ricoh and Vantage Towers. Justdoo brings that standard, and the values that go with it, within reach of SMEs.</p>
+          <p class="empakt__nom">The name empakt stands for <em>impact</em> with <em>empathy</em> and <em>knowledge transfer</em>.</p>
         </div>
         <figure class="empakt__image revele" style="--retard:.1s">
-          <img src="../assets/empakt-spirale-foret.webp" alt="Aerial view of a river tracing a spiral through a forest, echoing the Empakt symbol." width="1280" height="853" loading="lazy">
+          <img src="../assets/empakt-feuille.webp" alt="The veins of a green leaf seen up close, tracing the empakt symbol." width="1536" height="1024" loading="lazy">
         </figure>
       </div>
 
@@ -1223,9 +1226,9 @@ html.logos-ouverts { overflow: hidden; }
       <div class="grille empakt__bas revele">
         <blockquote class="citation">
           <p>“The real deliverable is not a document or a system. It is the team. When I leave, the team is working. That is the measure of success.”</p>
-          <footer>Youcef Ramdane, founder of Empakt</footer>
+          <footer>Youcef Ramdane, founder of empakt</footer>
         </blockquote>
-        <img class="empakt__logo" src="../assets/empakt-logo-blanc.svg" alt="Empakt, together, to get there" lang="en" width="336" height="96" loading="lazy">
+        <img class="empakt__logo" src="../assets/empakt-logo-blanc.svg" alt="empakt, together, to get there" lang="en" width="336" height="96" loading="lazy">
       </div>
     </div>
   </section>
@@ -1263,7 +1266,7 @@ html.logos-ouverts { overflow: hidden; }
         </div>
         <button class="btn" type="submit">Send my enquiry</button>
         <p class="formulaire__etat" id="formulaire-etat" role="status"></p>
-        <p class="formulaire__mention">We only use your details to get back to you.</p>
+        <p class="formulaire__mention">We only use your details to get back to you. <a href="privacy.html">Your data and your rights</a></p>
       </form>
     </div>
   </section>
@@ -1284,15 +1287,21 @@ html.logos-ouverts { overflow: hidden; }
         <a href="#offre">What we do</a>
         <a href="#back-office">Service centre</a>
         <a href="#modes">Two modes</a>
-        <a href="#empakt">Empakt</a>
+        <a href="#empakt">empakt</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="pied__porte">
         <p>Behind Justdoo stands</p>
-        <img src="../assets/empakt-logo-vert.svg" alt="Empakt" width="336" height="96" loading="lazy">
+        <img src="../assets/empakt-logo-vert.svg" alt="empakt" width="336" height="96" loading="lazy">
       </div>
     </div>
-    <p class="pied__bas">© 2026 Justdoo. Odoo is a registered trademark of Odoo S.A., a company independent of Justdoo.</p>
+    <div class="pied__bas">
+      <p>© 2026 Justdoo. Odoo is a registered trademark of Odoo S.A., a company independent of Justdoo.</p>
+      <nav class="pied__legal" aria-label="Legal information">
+        <a href="legal-notice.html">Legal notice</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
     <p class="pied__outil avec-js"><a class="outil-logos" href="#logos">Logo options</a></p>
   </div>
 </footer>
@@ -1353,12 +1362,12 @@ html.logos-ouverts { overflow: hidden; }
     </div>
     <div class="couleurs__groupe couleurs__groupe--images" id="outil-images" role="group" aria-labelledby="outil-images-nom">
       <p class="couleurs__nom" id="outil-images-nom">Images</p>
-      <button type="button" class="img-choix" id="choix-images-vivant" data-choix-images="vivant" aria-pressed="true">
+      <button type="button" class="img-choix" id="choix-images-vivant" data-choix-images="vivant" aria-pressed="false">
         <span class="img-choix__picto" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 19c0-8.5 5-13.5 14-14 0 9-5 14-13 14M5 19c3-5 6-8 9.5-10"/></svg></span>
         <span>The living world<small>Shell, leaf, bee, butterfly</small></span>
         <span class="coche" aria-hidden="true">✓</span>
       </button>
-      <button type="button" class="img-choix" id="choix-images-solution" data-choix-images="solution" aria-pressed="false">
+      <button type="button" class="img-choix" id="choix-images-solution" data-choix-images="solution" aria-pressed="true">
         <span class="img-choix__picto" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M8 15.5v-3M12 15.5v-7M16 15.5V11"/></svg></span>
         <span>The solution<small>Drawn screens, in the colours of the page</small></span>
         <span class="coche" aria-hidden="true">✓</span>
@@ -1371,14 +1380,14 @@ html.logos-ouverts { overflow: hidden; }
     </div>
     <div class="couleurs__groupe couleurs__groupe--palettes" id="outil-couleurs" role="group" aria-labelledby="outil-couleurs-nom">
       <p class="couleurs__nom" id="outil-couleurs-nom">Colours</p>
-      <button type="button" class="pal-choix" data-palette="origine" aria-pressed="true">
+      <button type="button" class="pal-choix" data-palette="origine" aria-pressed="false">
         <span class="pastilles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         <span>Amethyst and coral<small>Original palette, violet and orange</small></span>
         <span class="coche" aria-hidden="true">✓</span>
       </button>
-      <button type="button" class="pal-choix" data-palette="foret" aria-pressed="false">
+      <button type="button" class="pal-choix" data-palette="foret" aria-pressed="true">
         <span class="pastilles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span>Forest and clay<small>Deep greens, close to Empakt</small></span>
+        <span>Forest and clay<small>Deep greens, close to empakt</small></span>
         <span class="coche" aria-hidden="true">✓</span>
       </button>
       <button type="button" class="pal-choix" data-palette="lagon" aria-pressed="false">
@@ -1440,7 +1449,7 @@ html.logos-ouverts { overflow: hidden; }
     var carteCouleurs = document.getElementById('couleurs-carte');
     var choixPalettes = tous('.pal-choix', outilCouleurs);
     var poserPalette = function (id) {
-      if (!choixPalettes.some(function (b) { return b.getAttribute('data-palette') === id; })) id = 'origine';
+      if (!choixPalettes.some(function (b) { return b.getAttribute('data-palette') === id; })) id = 'foret';
       racine.setAttribute('data-palette', id);
       choixPalettes.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-palette') === id)); });
       try { window.localStorage.setItem('justdoo-palette', id); } catch (e) { /* stockage indisponible : sans gravité */ }
@@ -1462,12 +1471,12 @@ html.logos-ouverts { overflow: hidden; }
         choisirPalette(b.getAttribute('data-palette'), evt.clientX || r.left + 20, evt.clientY || r.top + 20);
       });
     });
-    poserPalette(racine.getAttribute('data-palette') || 'origine');
+    poserPalette(racine.getAttribute('data-palette') || 'foret');
 
-    /* Images : un nom inconnu (adresse erronée, ancien choix) ramène au jeu « vivant ». */
+    /* Images : un nom inconnu (adresse erronée, ancien choix) ramène au jeu par défaut, « solution ». */
     var choixImages = tous('.img-choix', outilCouleurs);
     var poserImages = function (id) {
-      if (!choixImages.some(function (b) { return b.getAttribute('data-choix-images') === id; })) id = 'vivant';
+      if (!choixImages.some(function (b) { return b.getAttribute('data-choix-images') === id; })) id = 'solution';
       racine.setAttribute('data-images', id);
       choixImages.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-choix-images') === id)); });
       try { window.localStorage.setItem('justdoo-images', id); } catch (e) { /* stockage indisponible : sans gravité */ }
@@ -1475,7 +1484,7 @@ html.logos-ouverts { overflow: hidden; }
     choixImages.forEach(function (b) {
       b.addEventListener('click', function () { poserImages(b.getAttribute('data-choix-images')); });
     });
-    poserImages(racine.getAttribute('data-images') || 'vivant');
+    poserImages(racine.getAttribute('data-images') || 'solution');
 
     /* Logo : le panneau et la page « Pistes de logo » pilotent le même choix, tenu par assets/logos.js.
        Si ce fichier n'a pas pu se charger, le groupe disparaît du panneau. */
@@ -1529,23 +1538,13 @@ html.logos-ouverts { overflow: hidden; }
   }
 
   /* ---------- Journal du héros ----------
-     Les tâches faites s'allument une à une. Les paiements, eux, attendent le visiteur :
-     c'est lui qui bascule l'interrupteur (« aucun paiement sans votre validation »). */
+     Les tâches prises en charge par Justdoo s'allument une à une. */
   var journal = document.getElementById('journal');
   if (journal && !mouvementReduit) {
     var faites = tous('.est-fait', journal);
     faites.forEach(function (l) { l.classList.remove('est-fait'); });
     faites.forEach(function (l, i) {
       setTimeout(function () { l.classList.add('est-fait'); }, 700 + i * 420);
-    });
-  }
-  var lignePaiements = document.getElementById('ligne-paiements');
-  if (lignePaiements) {
-    var valider = lignePaiements.querySelector('.journal__valider');
-    valider.addEventListener('click', function () {
-      var oui = valider.getAttribute('aria-checked') !== 'true';
-      valider.setAttribute('aria-checked', String(oui));
-      lignePaiements.classList.toggle('est-fait', oui);
     });
   }
 

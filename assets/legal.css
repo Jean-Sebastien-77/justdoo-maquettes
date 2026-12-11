@@ -1,0 +1,55 @@
+/* Pages légales (mentions légales et confidentialité, en français et en anglais).
+   Feuille à part : ces pages n'ont besoin ni du script ni des styles de la page d'accueil.
+   Couleurs de la palette Forêt, celle de la page par défaut. Si la palette retenue change, reprendre les quatre teintes. */
+:root {
+  --fonce: #12423A;
+  --vif: #3A7860;
+  --accent: #F28B4B;
+  --clair: #E6DFC4;
+  --papier: color-mix(in srgb, var(--clair) 14%, #fff);
+  --encre-douce: color-mix(in srgb, var(--fonce) 76%, var(--papier));
+  --filet: color-mix(in srgb, var(--fonce) 16%, transparent);
+  --marge: clamp(20px, 4.4vw, 64px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--fonce);
+  font-family: 'Red Hat Text', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--fonce); outline-offset: 3px; border-radius: 2px; }
+
+.legal-tete, .legal, .legal-pied { max-width: calc(46rem + 2 * var(--marge)); margin-inline: auto; padding-inline: var(--marge); }
+.legal-tete { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; }
+.legal-marque { font-family: 'Red Hat Display', 'Avenir Next', Arial, sans-serif; font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
+.legal-marque span { color: var(--accent); }
+.legal-tete nav { display: flex; gap: 1.25rem; font-size: .9375rem; font-weight: 600; }
+
+.legal { padding-block: clamp(32px, 6vw, 72px) clamp(48px, 8vw, 96px); }
+.legal h1, .legal h2 { font-family: 'Red Hat Display', 'Avenir Next', Arial, sans-serif; line-height: 1.15; letter-spacing: -.015em; }
+.legal h1 { margin: 0 0 .5rem; font-size: clamp(2.2rem, 5vw, 3.25rem); font-weight: 800; }
+.legal h2 { margin: 2.75rem 0 .75rem; font-size: 1.375rem; font-weight: 700; }
+.legal p, .legal ul, .legal dl { margin: 0 0 1rem; }
+.legal ul { padding-left: 1.2rem; }
+.legal li { margin-bottom: .35rem; }
+.legal li::marker { color: var(--vif); }
+.legal dl { display: grid; grid-template-columns: minmax(9rem, 14rem) 1fr; gap: .5rem 1.25rem; }
+.legal dt { font-weight: 600; }
+.legal dd { margin: 0; }
+.legal-date { color: var(--encre-douce); font-size: .9375rem; }
+@media (max-width: 560px) {
+  .legal dl { grid-template-columns: 1fr; gap: .1rem; }
+  .legal dd { margin-bottom: .75rem; }
+}
+
+/* Information encore inconnue : bien visible tant qu'elle n'est pas remplie.
+   Avant la mise en ligne, `grep -r a-completer` ne doit plus rien trouver. */
+.a-completer { padding: 0 .25em; border-radius: 3px; background: #FFE27A; color: #3A2A00; font-weight: 600; }
+
+.legal-pied { padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--filet); font-size: .875rem; color: var(--encre-douce); }
