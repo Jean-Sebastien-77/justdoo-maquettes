@@ -14,9 +14,28 @@
 <body>
 <!-- Les passages surlignés (classe a-completer) sont à confirmer ou à remplir avant la mise en ligne.
      Les sous-traitants dépendent de ce qui recevra le formulaire (ADRESSE_ENVOI dans index.html) : à lister quand il sera branché. -->
-<header class="legal-tete">
-  <a class="legal-marque" href="index.html">justd<span>oo</span></a>
-  <nav aria-label="Langue"><a href="uk/privacy.html" hreflang="en-GB" lang="en-GB">English</a></nav>
+<div class="langues-haut">
+  <div class="wrap">
+    <a class="langue" id="langue-haut" href="uk/privacy.html" hreflang="en-GB"><span class="langue__code langue__code--uk" aria-hidden="true">UK</span><span class="bascule" aria-hidden="true"><span class="bascule__point"></span></span><span class="langue__code langue__code--fr" aria-hidden="true">FR</span><span class="sr" lang="en-GB">English version (UK)</span></a>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="wrap entete__in">
+    <a class="logo" href="index.html" aria-label="Justdoo, retour à l’accueil">
+      <span class="logo__mot" aria-hidden="true">justd<span class="bascule bascule--logo est-active"><span class="bascule__o"></span><span class="bascule__point"></span></span></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html#offre">L’offre</a>
+      <a href="index.html#back-office">Le centre de services</a>
+      <a href="index.html#modes">Deux modes</a>
+      <a href="index.html#empakt">empakt</a>
+    </nav>
+    <div class="entete__fin">
+      <a class="langue" id="langue-entete" href="uk/privacy.html" hreflang="en-GB"><span class="langue__code langue__code--uk" aria-hidden="true">UK</span><span class="bascule" aria-hidden="true"><span class="bascule__point"></span></span><span class="langue__code langue__code--fr" aria-hidden="true">FR</span><span class="sr" lang="en-GB">English version (UK)</span></a>
+      <a class="btn btn--petit" href="index.html#contact">Parler de votre projet</a>
+    </div>
+  </div>
 </header>
 
 <main class="legal">

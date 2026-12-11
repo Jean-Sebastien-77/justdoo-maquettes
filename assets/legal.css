@@ -10,6 +10,16 @@
   --encre-douce: color-mix(in srgb, var(--fonce) 76%, var(--papier));
   --filet: color-mix(in srgb, var(--fonce) 16%, transparent);
   --marge: clamp(20px, 4.4vw, 64px);
+  /* Noms repris de index.html, pour que l'en-tête copié plus bas reste identique à celui de l'accueil. */
+  --titre: var(--fonce);
+  --encre: var(--fonce);
+  --marque: var(--accent);
+  --bouton: var(--fonce);
+  --sur-bouton: var(--papier);
+  --sur-accent: color-mix(in srgb, var(--fonce) 85%, #000);
+  --f-titre: 'Red Hat Display', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+  --f-texte: 'Red Hat Text', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+  --doux: cubic-bezier(.2, .7, .2, 1);
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -25,11 +35,67 @@ body {
 a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
 :focus-visible { outline: 2px solid var(--fonce); outline-offset: 3px; border-radius: 2px; }
 
-.legal-tete, .legal, .legal-pied { max-width: calc(46rem + 2 * var(--marge)); margin-inline: auto; padding-inline: var(--marge); }
-.legal-tete { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; }
-.legal-marque { font-family: 'Red Hat Display', 'Avenir Next', Arial, sans-serif; font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
-.legal-marque span { color: var(--accent); }
-.legal-tete nav { display: flex; gap: 1.25rem; font-size: .9375rem; font-weight: 600; }
+/* En-tête : copie de celui de index.html (sections 2 et 4 de sa feuille). Toute retouche là-bas se reporte ici.
+   Seule différence : pas de script ici, donc le filet sous l'en-tête est toujours affiché. */
+.wrap { width: 100%; max-width: calc(1240px + 2 * var(--marge)); margin-inline: auto; padding-inline: var(--marge); }
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.bascule {
+  --h: 1.625rem;
+  --jeu: calc(var(--h) * .16);
+  --d: calc(var(--h) - 2 * var(--jeu));
+  position: relative; display: inline-block; flex: none;
+  width: calc(var(--d) * 2 + var(--jeu) * 2 + var(--h) * .2); height: var(--h);
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 max(1.5px, calc(var(--h) * .075)) currentColor;
+}
+.bascule__o, .bascule__point { position: absolute; top: var(--jeu); left: var(--jeu); width: var(--d); height: var(--d); border-radius: 50%; }
+.bascule__o { box-shadow: inset 0 0 0 calc(var(--d) * .2) currentColor; }
+.bascule__point { background: var(--accent); opacity: 0; transform: scale(.4); transition: transform .28s var(--doux), opacity .16s ease; }
+.bascule.est-active { background: currentColor; }
+.bascule.est-active .bascule__o { color: var(--papier); }
+.bascule.est-active .bascule__point { opacity: 1; transform: translateX(calc(var(--d) + var(--h) * .2)); }
+.logo { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+.logo__mot { display: inline-flex; align-items: baseline; font-family: var(--f-titre); font-weight: 800; font-size: 1.75rem; line-height: 1; letter-spacing: -0.05em; color: var(--titre); }
+.bascule--logo { --h: .64em; margin-left: .09em; transform: translateY(.065em); }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 3rem; padding: .8rem 1.5rem;
+  border: 0; border-radius: 999px;
+  background: var(--bouton); color: var(--sur-bouton);
+  font-family: var(--f-texte); font-size: 1rem; font-weight: 600; line-height: 1.1; text-decoration: none; white-space: nowrap;
+  transition: background-color .18s ease, color .18s ease, transform .12s ease;
+}
+.btn:hover { background: var(--accent); color: var(--sur-accent); }
+.btn:active { transform: scale(.975); }
+.btn--petit { min-height: 2.75rem; padding: .6rem 1.15rem; font-size: .9375rem; }
+.entete { position: sticky; top: 0; z-index: 40; background: var(--papier); border-bottom: 1px solid var(--filet); }
+.entete__in { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 72px; }
+.entete .logo__mot { font-size: 2rem; }
+.entete nav { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2.25rem); }
+.entete nav a { font-size: .9375rem; font-weight: 500; text-decoration: none; padding: .75rem 0; background: linear-gradient(currentColor, currentColor) 0 calc(100% - .55rem) / 0 1px no-repeat; transition: background-size .25s var(--doux); }
+.entete nav a:hover { background-size: 100% 1px; }
+.entete__fin { display: flex; align-items: center; gap: clamp(.75rem, 1.6vw, 1.5rem); }
+.langue { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; font-family: var(--f-titre); font-size: .8125rem; font-weight: 600; letter-spacing: .06em; line-height: 1; text-decoration: none; color: var(--encre-douce); }
+.langue .bascule { --h: 1.25rem; color: var(--encre); }
+html[lang="fr"] .langue__code--fr, html[lang^="en"] .langue__code--uk { font-weight: 800; color: var(--encre); }
+.langue .bascule__point { opacity: 1; transform: none; background: var(--marque); }
+html[lang="fr"] .langue .bascule__point { transform: translateX(calc(var(--d) + var(--h) * .2)); }
+.langues-haut { display: none; }
+.langues-haut .wrap { display: flex; justify-content: flex-end; }
+@media (max-width: 960px) {
+  .entete nav { display: none; }
+}
+@media (max-width: 560px) {
+  .langues-haut { display: block; }
+  .entete .langue { display: none; }
+}
+@media (max-width: 400px) {
+  .entete__in { gap: 1rem; }
+  .entete .logo__mot { font-size: 1.625rem; }
+  .entete .btn { padding-inline: .9rem; font-size: .875rem; }
+}
+
+.legal, .legal-pied { max-width: calc(46rem + 2 * var(--marge)); margin-inline: auto; padding-inline: var(--marge); }
 
 .legal { padding-block: clamp(32px, 6vw, 72px) clamp(48px, 8vw, 96px); }
 .legal h1, .legal h2 { font-family: 'Red Hat Display', 'Avenir Next', Arial, sans-serif; line-height: 1.15; letter-spacing: -.015em; }

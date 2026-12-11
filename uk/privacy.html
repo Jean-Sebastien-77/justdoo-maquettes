@@ -14,9 +14,28 @@
 <body>
 <!-- Page écrite à la main, pas fabriquée par _build/version-uk.py : la garder alignée sur ../confidentialite.html.
      Les passages surlignés (classe a-completer) sont à confirmer ou à remplir avant la mise en ligne. -->
-<header class="legal-tete">
-  <a class="legal-marque" href="index.html">justd<span>oo</span></a>
-  <nav aria-label="Language"><a href="../confidentialite.html" hreflang="fr" lang="fr">Français</a></nav>
+<div class="langues-haut">
+  <div class="wrap">
+    <a class="langue" id="langue-haut" href="../confidentialite.html" hreflang="fr"><span class="langue__code langue__code--uk" aria-hidden="true">UK</span><span class="bascule" aria-hidden="true"><span class="bascule__point"></span></span><span class="langue__code langue__code--fr" aria-hidden="true">FR</span><span class="sr" lang="fr">Version française</span></a>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="wrap entete__in">
+    <a class="logo" href="index.html" aria-label="Justdoo, back to home page">
+      <span class="logo__mot" aria-hidden="true">justd<span class="bascule bascule--logo est-active"><span class="bascule__o"></span><span class="bascule__point"></span></span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#offre">What we do</a>
+      <a href="index.html#back-office">Service centre</a>
+      <a href="index.html#modes">Two modes</a>
+      <a href="index.html#empakt">empakt</a>
+    </nav>
+    <div class="entete__fin">
+      <a class="langue" id="langue-entete" href="../confidentialite.html" hreflang="fr"><span class="langue__code langue__code--uk" aria-hidden="true">UK</span><span class="bascule" aria-hidden="true"><span class="bascule__point"></span></span><span class="langue__code langue__code--fr" aria-hidden="true">FR</span><span class="sr" lang="fr">Version française</span></a>
+      <a class="btn btn--petit" href="index.html#contact">Discuss your project</a>
+    </div>
+  </div>
 </header>
 
 <main class="legal">
